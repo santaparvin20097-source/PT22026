@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elias Varga – Machine Learning Engineer (Fictional CV)</title>
+  <style>
+    :root {
+      --ink: #1d2733;
+      --muted: #5b6776;
+      --paper: #fbfaf7;
+      --panel: #eef2f1;
+      --accent: #1f6f66;
+      --rule: #cfd8d6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+    .page {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 3rem;
+    }
+
+    header { border-bottom: 3px solid var(--accent); padding-bottom: 1.25rem; margin-bottom: 2rem;
+             display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+    .photo { width: 140px; height: 140px; border-radius: 50%; object-fit: cover;
+             border: 4px solid var(--accent); flex-shrink: 0; }
+    .intro { flex: 1; min-width: 260px; }
+    header h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      line-height: 1.1;
+      margin: 0 0 .35rem;
+      letter-spacing: -0.01em;
+    }
+    .title { font-size: 1.2rem; color: var(--accent); margin: 0 0 1rem; font-weight: 600; }
+    .profile { max-width: 68ch; margin: 0; }
+
+    .layout { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+    @media (min-width: 760px) {
+      .layout { grid-template-columns: 2fr 1fr; gap: 3rem; }
+    }
+
+    section { margin-bottom: 2rem; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.4rem;
+      margin: 0 0 .8rem;
+      padding-bottom: .3rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    h3 { font-size: 1.05rem; margin: 0; }
+    .meta { color: var(--muted); font-size: .92rem; margin: 0 0 .4rem; }
+    article { margin-bottom: 1.4rem; }
+    ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+    li { margin-bottom: .25rem; }
+
+    aside section {
+      background: var(--panel);
+      padding: 1rem 1.2rem;
+      border-radius: 6px;
+    }
+    aside h2 { font-size: 1.15rem; }
+    aside ul { list-style: none; padding: 0; }
+    aside li { margin-bottom: .5rem; }
+    .skill-group { font-weight: 600; display: block; }
+
+    footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
+
+    @media print {
+      body { background: #fff; }
+      .page { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <header>
+      <img class="photo" src="photo.png" alt="Profile photo of Elias Varga (fictional)">
+      <div class="intro">
+        <h1>Elias Varga</h1>
+        <p class="title">Machine Learning Engineer</p>
+        <p class="profile">
+          Machine learning engineer with five years of experience building image-recognition
+          and recommendation systems. I enjoy turning research ideas into small, reliable
+          apps that people actually use, and I care about clear code and reproducible experiments.
+        </p>
+      </div>
+    </header>
+
+    <div class="layout">
+      <main>
+
+        <section id="experience">
+          <h2>Work Experience</h2>
+
+          <article>
+            <h3>Senior ML Engineer, Lumenfield Labs</h3>
+            <p class="meta">Aug 2023 – Present, Northvale (fictional)</p>
+            <ul>
+              <li>Led a team of four that built a plant-disease detector, reaching 94% accuracy on a held-out test set.</li>
+              <li>Cut model inference time by 40% by exporting models to ONNX and batching requests.</li>
+              <li>Set up an experiment-tracking workflow used by the whole data team.</li>
+            </ul>
+          </article>
+
+          <article>
+            <h3>Machine Learning Engineer, BrightPath Software</h3>
+            <p class="meta">Jul 2021 – Jul 2023, Eastmarch (fictional)</p>
+            <ul>
+              <li>Built a course recommendation engine that raised student sign-ups by 18%.</li>
+              <li>Wrote data-cleaning pipelines in Python and SQL for over two million records.</li>
+            </ul>
+          </article>
+
+          <article>
+            <h3>Junior Developer (Intern), Pinecrest Studio</h3>
+            <p class="meta">Jun 2020 – Dec 2020, Remote (fictional)</p>
+            <ul>
+              <li>Developed responsive web pages with HTML, CSS and JavaScript.</li>
+              <li>Fixed bugs and wrote unit tests for a mobile scheduling app.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section id="projects">
+          <h2>Projects</h2>
+
+          <article>
+            <h3>LeafLens – Plant Identifier App</h3>
+            <p class="meta">Python, PyTorch, Flutter</p>
+            <p>A mobile app that identifies common garden plants from a photo and suggests care tips. Trained a ResNet-based classifier on 30,000 images.</p>
+          </article>
+
+          <article>
+            <h3>StudyBuddy – Flashcard Generator</h3>
+            <p class="meta">Python, Flask, scikit-learn</p>
+            <p>A web tool that reads lecture notes and generates review flashcards using keyword extraction.</p>
+          </article>
+
+          <article>
+            <h3>CampusRoute – Walking Route Planner</h3>
+            <p class="meta">JavaScript, Node.js</p>
+            <p>An open-source route planner for university campuses that finds the shortest covered path between buildings.</p>
+          </article>
+        </section>
+
+        <section id="education">
+          <h2>Education</h2>
+
+          <article>
+            <h3>M.Sc. in Artificial Intelligence</h3>
+            <p class="meta">Northvale Institute of Technology (fictional), graduated 2021</p>
+            <p>Thesis: Efficient convolutional networks for low-power devices.</p>
+          </article>
+
+          <article>
+            <h3>B.Sc. in Computer Science</h3>
+            <p class="meta">Eastmarch State University (fictional), graduated 2019</p>
+            <p>Graduated with honors; teaching assistant for Data Structures.</p>
+          </article>
+        </section>
+
+      </main>
+
+      <aside>
+
+        <section id="skills">
+          <h2>Technical Skills</h2>
+          <ul>
+            <li><span class="skill-group">Languages</span>Python, JavaScript, SQL, C++</li>
+            <li><span class="skill-group">ML Frameworks</span>PyTorch, TensorFlow, scikit-learn</li>
+            <li><span class="skill-group">Web</span>HTML, CSS, Flask, Node.js</li>
+            <li><span class="skill-group">Tools</span>Git, GitHub, Docker, Jupyter, Linux</li>
+            <li><span class="skill-group">Languages (spoken)</span>English, Spanish</li>
+          </ul>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <ul>
+            <li>Email: <a href="mailto:elias.varga@example.com">elias.varga@example.com</a></li>
+            <li>Phone: +00 000 000 0000</li>
+            <li>Website: <a href="https://example.com/elias">example.com/elias</a></li>
+            <li>Location: Northvale (fictional city)</li>
+          </ul>
+        </section>
+
+      </aside>
+    </div>
+
+    <footer>
+      This CV uses an invented identity and imaginary details. Created for Homework 3.
+    </footer>
+
+  </div>
+</body>
+</html>
